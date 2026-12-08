@@ -1,0 +1,716 @@
+[
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/kin.py",
+    "path": "original_runs/cycle/kin.py",
+    "bytes": 4008,
+    "sha256": "9f98ceef6daa819de508d91e695930709e6edc7a7c2c49b2ce897c1c74464581"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/relay_sites.csv",
+    "path": "original_runs/cycle/relay_sites.csv",
+    "bytes": 686,
+    "sha256": "612fd27341cf6e69e7c92cbb10757af106e8c7b20d440d8ffe6bb45ce1d02c5e"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/cycle_sensitivity.csv",
+    "path": "original_runs/cycle/cycle_sensitivity.csv",
+    "bytes": 78006,
+    "sha256": "35b2f0a81527bf29dc8ead10282da88e8bee5dd25845cf437499ff4897bf0e68"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/states_recomputed.csv",
+    "path": "original_runs/cycle/states_recomputed.csv",
+    "bytes": 11068,
+    "sha256": "dd9ee92740f471e53d2fb5ed05fa2db7bd09d82f13df5d23c635ad142100a267"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/wet_sodium_chi_gamma0.2.npz",
+    "path": "original_runs/cycle/wet_sodium_chi_gamma0.2.npz",
+    "bytes": 112867,
+    "sha256": "0e94e35ee83575f9db686cf871e497a498a6a91d28ab931a1f7ed503d20db358"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/dynamic_cycle.py",
+    "path": "original_runs/cycle/dynamic_cycle.py",
+    "bytes": 4028,
+    "sha256": "8274290ce0eb1d5b56fee283289b539b09533e90ae610d0374f158e146d6cd27"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/conformations_refined.csv",
+    "path": "original_runs/cycle/conformations_refined.csv",
+    "bytes": 2801,
+    "sha256": "1bcaa189cd4f0f2478e4b5ef30f9491c11393468d67b9e5a415692a0fc36a78b"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/refine.py",
+    "path": "original_runs/cycle/refine.py",
+    "bytes": 2960,
+    "sha256": "fdb5efb3b30f1469873502d24b02601aa89bcb2bd907c0ca025bdeb73f09fc00"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/relay_cross.npz",
+    "path": "original_runs/cycle/relay_cross.npz",
+    "bytes": 912,
+    "sha256": "73bb734dca9b786154b789e3ffabcb35950fd1825cee21299e204e7ee8c1f4dd"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/README.txt",
+    "path": "original_runs/cycle/README.txt",
+    "bytes": 2039,
+    "sha256": "189be423c0c5bd01e53da5ba440b54f5f33fb4379a5d84ffe27e1a01030ec6a5"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/field_audit.csv",
+    "path": "original_runs/cycle/field_audit.csv",
+    "bytes": 5415,
+    "sha256": "0cb7ceb33210a2842f87a06af6f46aca7aec66df86cc925ae06ef08e91302ef0"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/wet_sodium_chi_gamma1.npz",
+    "path": "original_runs/cycle/wet_sodium_chi_gamma1.npz",
+    "bytes": 113090,
+    "sha256": "b38851ffb2fb9786d711d3209b8153f28d195d773d984a75bd9b64adb90f6319"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/dry_sodium_chi_gamma5.npz",
+    "path": "original_runs/cycle/dry_sodium_chi_gamma5.npz",
+    "bytes": 112977,
+    "sha256": "6c63266f6c63c4888e9f6308a7bcf96a5a58baa373ab25f7eaaaff548173626c"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/core.py",
+    "path": "original_runs/cycle/core.py",
+    "bytes": 4184,
+    "sha256": "4254c8b744eea14b56ffd8787bbceec16dda85af2619b9c6ea86b63932d8aca3"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/wet_sodium_chi_gamma5.npz",
+    "path": "original_runs/cycle/wet_sodium_chi_gamma5.npz",
+    "bytes": 113038,
+    "sha256": "cecf67eae741007c3c167806c6afe5fefe25ca141006c323fc1a3587e4b98f90"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/relay_release.csv",
+    "path": "original_runs/cycle/relay_release.csv",
+    "bytes": 559,
+    "sha256": "2faa10111328febe26b4562ef6059b0af8e19ad2b9f6ae4cf8fd1fe82684e2b3"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/conformational_paths.csv",
+    "path": "original_runs/cycle/conformational_paths.csv",
+    "bytes": 2054,
+    "sha256": "94b1da623903e70fd61c1cbd7e7771bd5e09c490357fc32f38076d27c5c16c44"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/secondary.py",
+    "path": "original_runs/cycle/secondary.py",
+    "bytes": 2018,
+    "sha256": "a1228a2e4c9d8ba8e2fc07de5535aea137ea6bf4b8dc00aaf0791476c0735022"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/dry_sodium_chi_gamma1.npz",
+    "path": "original_runs/cycle/dry_sodium_chi_gamma1.npz",
+    "bytes": 113045,
+    "sha256": "9d2246f70301b174985af88553b86e448c70879f2df4562789e8a1f97506475a"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/thermo_sensitivity.csv",
+    "path": "original_runs/cycle/thermo_sensitivity.csv",
+    "bytes": 7069,
+    "sha256": "e260439c916ef92f8b022bf4d46572d6b4e73a546e2056c4ade258346a3d3a2c"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/relay_states.csv",
+    "path": "original_runs/cycle/relay_states.csv",
+    "bytes": 909,
+    "sha256": "c48297c5b5eb71fa58ada8a13f0ecbc79da9be3f0d5a5f5b76309c5f321a617c"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/sodium_mechanical_sensitivity.csv",
+    "path": "original_runs/cycle/sodium_mechanical_sensitivity.csv",
+    "bytes": 2148,
+    "sha256": "17cdd8997696e52722fa76be4bbc6d4337ddd38ba85eae0eb7acd936cbf6992b"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/secondary_protonation_cycle.csv",
+    "path": "original_runs/cycle/secondary_protonation_cycle.csv",
+    "bytes": 40333,
+    "sha256": "22fe20bf17e1bc9c5be54947578ab22dfaf0191f825300b3c67be5e08225517d"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/dry_sodium_chi_gamma0.2.npz",
+    "path": "original_runs/cycle/dry_sodium_chi_gamma0.2.npz",
+    "bytes": 112822,
+    "sha256": "0dd57e44955236b7271fa9939a2edf01e458cf9fc7c99ff4e49c970650c3dd48"
+  },
+  {
+    "archive": "DAB_integrated_sodium_cycle_analysis.zip",
+    "member": "DAB_cycle_analysis/extra.py",
+    "path": "original_runs/cycle/extra.py",
+    "bytes": 1263,
+    "sha256": "3efab5d7f935104c20efbf06c5afc6d060d64bf477d197aeb88206dbb5f0dae6"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "README.txt",
+    "path": "original_runs/mechanical/README.txt",
+    "bytes": 1394,
+    "sha256": "ccecdbcd4064599eea8512f6d720bf5773fcf0d6a19a5d21c343753520ead745"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "MpsAB_Kdry.npz",
+    "path": "original_runs/mechanical/MpsAB_Kdry.npz",
+    "bytes": 2020635,
+    "sha256": "f9f5f8c825abe05306b9e6c74dee3d54142a73f0fcb959804c2f24fe884ef177"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "MpsAB_Kwet.npz",
+    "path": "original_runs/mechanical/MpsAB_Kwet.npz",
+    "bytes": 2167329,
+    "sha256": "54e92157dbc36357f4615349a2981a4e3efa344e966c4392190564b9e646d567"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "MpsAB_projected_green.npz",
+    "path": "original_runs/mechanical/MpsAB_projected_green.npz",
+    "bytes": 27386,
+    "sha256": "743cd0fe6ec7a89d9604f98c57a979ddb9c1bba8da3b6c97d1c2bdc539ba1c35"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "MpsAB_strain_scores.npz",
+    "path": "original_runs/mechanical/MpsAB_strain_scores.npz",
+    "bytes": 32013,
+    "sha256": "854aeae0b9ea2cde354ce003c8df09604c4d86c002262e33676a695d53ba0683"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "DAB2_Kdry.npz",
+    "path": "original_runs/mechanical/DAB2_Kdry.npz",
+    "bytes": 2015401,
+    "sha256": "197696550b2cfa8824006ccbfb1b983ff6a01584d02ac3482586450a0549f3ac"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "DAB2_Kwet.npz",
+    "path": "original_runs/mechanical/DAB2_Kwet.npz",
+    "bytes": 2382397,
+    "sha256": "940f80ea240275bb520916ee2e717e1e4c1bc1fa82f08b748d46388d0668165d"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "DAB2_projected_green.npz",
+    "path": "original_runs/mechanical/DAB2_projected_green.npz",
+    "bytes": 26762,
+    "sha256": "c553557b44cc3c78ab87f8eb4c81a49b85c9e6006c1447327ae0873b622417d7"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "DAB2_strain_scores.npz",
+    "path": "original_runs/mechanical/DAB2_strain_scores.npz",
+    "bytes": 30358,
+    "sha256": "d3b8b978d8f856630f1af4fc5d6ad423b5048bccf35bb5849f3d289c4e7e0e4e"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "g.py",
+    "path": "original_runs/mechanical/g.py",
+    "bytes": 6343,
+    "sha256": "d6bc25a7c9c9a1c54c9778aef6d71c3b902f5b5abc14cf81626418b4624200e9"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "g2.py",
+    "path": "original_runs/mechanical/g2.py",
+    "bytes": 3131,
+    "sha256": "260fcb3ba4b6a3c732735d3828d289f26dc0e54d4eb57ad41cdacbf3f9d97ad6"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "checkg.py",
+    "path": "original_runs/mechanical/checkg.py",
+    "bytes": 2067,
+    "sha256": "6e9c8012c48985fa48117272d2979c46d6223614cb7ca3e908dab7100d0e22a6"
+  },
+  {
+    "archive": "DAB_mechanical_green_functions.zip",
+    "member": "g2.out",
+    "path": "original_runs/mechanical/g2.out",
+    "bytes": 13165,
+    "sha256": "f4fa6ced67c3ad0b5b96dcd59edb4671282af9119c406fac40304327800d866f"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "README.txt",
+    "path": "original_runs/dynamics/README.txt",
+    "bytes": 2071,
+    "sha256": "1de0bf42c9e7ed688d02c65013e50afd0b4909b111434c698f3ac2ecd43fcf8a"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "mutation_exact.py",
+    "path": "original_runs/dynamics/mutation_exact.py",
+    "bytes": 1864,
+    "sha256": "55e414897d28d896082911aa55bd2230e49d675964c0956c35cbfbd267c502aa"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "reactive.py",
+    "path": "original_runs/dynamics/reactive.py",
+    "bytes": 6667,
+    "sha256": "94d95e9de7216b0f94a2811fb1c15c818ab759c0f109c7b6eb9446f77bd8b237"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "run.py",
+    "path": "original_runs/dynamics/run.py",
+    "bytes": 6588,
+    "sha256": "cb4e003e3071998b6952ffaffec7f087da04c4732465a6aa0e7064edd9ae7b80"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "EVB_gradients.csv",
+    "path": "original_runs/dynamics/EVB_gradients.csv",
+    "bytes": 2637,
+    "sha256": "3c46768557a89e7e9b8019b6eb222a90f6d9284ab139fcf14facb287858ec08b"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "dry_frequency_gamma0.2.csv",
+    "path": "original_runs/dynamics/dry_frequency_gamma0.2.csv",
+    "bytes": 67315,
+    "sha256": "d6ced8f1a3b5da0932fcd3810fe65e28a96f02760b32e034af1d5c39090b0566"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "dry_frequency_gamma1.0.csv",
+    "path": "original_runs/dynamics/dry_frequency_gamma1.0.csv",
+    "bytes": 67422,
+    "sha256": "205c1c57882da95809481d291b2b056d264a77b2bfc75003599bab56c3471c83"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "dry_frequency_gamma5.0.csv",
+    "path": "original_runs/dynamics/dry_frequency_gamma5.0.csv",
+    "bytes": 67590,
+    "sha256": "8a69211ed3702ff0cd74500e35b17be928f1264c58da4a12a5636bb64c26c27d"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "dry_suppressor_impulse.csv",
+    "path": "original_runs/dynamics/dry_suppressor_impulse.csv",
+    "bytes": 2207,
+    "sha256": "6d50b8ecf263841f066f5cae15db571b97e9d9826cbcd47607e26337096fcf5d"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "mutation_exact.csv",
+    "path": "original_runs/dynamics/mutation_exact.csv",
+    "bytes": 32728,
+    "sha256": "1c52dbf7c6626473b53751269efb74a575f025a6a8f405fe5ab670e41ac4120c"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "mutation_frequency.csv",
+    "path": "original_runs/dynamics/mutation_frequency.csv",
+    "bytes": 55971,
+    "sha256": "ee66fccfa237047152588dfa9adb5a7d5bfe64c78f909595c7dec9ae0cb76a96"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "reactive_frequency.csv",
+    "path": "original_runs/dynamics/reactive_frequency.csv",
+    "bytes": 33577,
+    "sha256": "a9271b9778a9aadc0c697d82458a8c2a98140384d58c81440b4efe909c17f25b"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "reactive_impulse.csv",
+    "path": "original_runs/dynamics/reactive_impulse.csv",
+    "bytes": 199699,
+    "sha256": "1afca8dd94a6885da789f6a6b0ddadfcf69dc307577b56f22ec602f6409241b8"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "reactive_modes.csv",
+    "path": "original_runs/dynamics/reactive_modes.csv",
+    "bytes": 3955,
+    "sha256": "5a029244f5d5e6ca3072e6a9921281914d7836aea48bed58f0c88e4040cf335b"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "water_self_energy.csv",
+    "path": "original_runs/dynamics/water_self_energy.csv",
+    "bytes": 703,
+    "sha256": "138b172592a85500a3b7172ceff236509ffb4a4f54a12d222a17b02a28a15f50"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "wet_frequency_gamma0.2.csv",
+    "path": "original_runs/dynamics/wet_frequency_gamma0.2.csv",
+    "bytes": 67288,
+    "sha256": "8b7567317edc57fd2c8b787d64493ea53372a64d1cf04f00f1de936117e16785"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "wet_frequency_gamma1.0.csv",
+    "path": "original_runs/dynamics/wet_frequency_gamma1.0.csv",
+    "bytes": 67497,
+    "sha256": "ac31915241cc635a8e8ef463f913bed5207473b6c47efe9f13c042aee80c2355"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "wet_frequency_gamma5.0.csv",
+    "path": "original_runs/dynamics/wet_frequency_gamma5.0.csv",
+    "bytes": 67590,
+    "sha256": "b304f35635a3576d360c0691ca7451e5b795665053d067a546867163c5886667"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "wet_suppressor_impulse.csv",
+    "path": "original_runs/dynamics/wet_suppressor_impulse.csv",
+    "bytes": 2193,
+    "sha256": "40f1b141db0b26e76b184494aa4ab087c8b494ab457ede0b1c67becf05a2ebd9"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "reactive.log",
+    "path": "original_runs/dynamics/reactive.log",
+    "bytes": 944,
+    "sha256": "b11711f0bd7980fc6a9225b918bed1e3c3b32256560323b69ec59172055d7f7a"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "run.log",
+    "path": "original_runs/dynamics/run.log",
+    "bytes": 1591,
+    "sha256": "b0c520e7a21af7fa99281da446f7f6a5b4241b5e180fd1fc649236c8e388d734"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "dry_responses.npz",
+    "path": "original_runs/dynamics/dry_responses.npz",
+    "bytes": 3600352,
+    "sha256": "d71126e108a1a792fada4b6e103a0231520b54a10f9be800ad7dc28a2e4cff68"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "wet_responses.npz",
+    "path": "original_runs/dynamics/wet_responses.npz",
+    "bytes": 3600460,
+    "sha256": "3af6d54d3df9efc30206d367a842735bf25dea0257a98e0a0e1b16704f6e588e"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "dry_suppressor_curves.npz",
+    "path": "original_runs/dynamics/dry_suppressor_curves.npz",
+    "bytes": 88857,
+    "sha256": "ae2efacc0b5e05b1f8c9a3b0730391f6e3182547ca6f6e5dc22fd9f89720672c"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "wet_suppressor_curves.npz",
+    "path": "original_runs/dynamics/wet_suppressor_curves.npz",
+    "bytes": 88874,
+    "sha256": "65b44acdd1833a6abcb9ad0974e92a5e7351153563522f8d8be89413a97f7b9c"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "dry_eigenvalues_gate_projections.npz",
+    "path": "original_runs/dynamics/dry_eigenvalues_gate_projections.npz",
+    "bytes": 416184,
+    "sha256": "cc88c7f1329db27791b7c4318a54f3f7e638cecbcbd416f0d93557d2a0b67108"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "wet_eigenvalues_gate_projections.npz",
+    "path": "original_runs/dynamics/wet_eigenvalues_gate_projections.npz",
+    "bytes": 431821,
+    "sha256": "8783bb448e2040ee7f5c5420c99dfdaef9ccd9465bcff583b4764a831cbae0d2"
+  },
+  {
+    "archive": "DAB_retarded_dynamics_results.zip",
+    "member": "Kwet_full.npz",
+    "path": "original_runs/dynamics/Kwet_full.npz",
+    "bytes": 2095744,
+    "sha256": "51eebc0a46c7f01efa5bafdd55c2dc3eb45db830f47ba4532e0729a7bbd6408a"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB2_HCO3_enclosure.npy",
+    "path": "original_runs/fields/DAB2_HCO3_enclosure.npy",
+    "bytes": 182701,
+    "sha256": "a3ed8b462dda721ab5c62b36a58d9bc84340de6d60443338a0cd8c3b533a7cb1"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB2_HCO3.npz",
+    "path": "original_runs/fields/DAB2_HCO3.npz",
+    "bytes": 3144176,
+    "sha256": "e4270bcdd360738ad2db8fb3e9f99758775f947fc0090462686732805f6bb020"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/Mrp_6Z16.npz",
+    "path": "original_runs/fields/Mrp_6Z16.npz",
+    "bytes": 9878768,
+    "sha256": "409fbe6f1deee9dffa1a319a1383682f6101e0e8c8f584eb28856bcbbf124ddc"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB1_B_enclosure.npy",
+    "path": "original_runs/fields/DAB1_B_enclosure.npy",
+    "bytes": 230712,
+    "sha256": "0efc044e33928d4c85d131cac80cc0d38a79db3d0e0faeca81efa2d03446ea70"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB1_A.npz",
+    "path": "original_runs/fields/DAB1_A.npz",
+    "bytes": 3069080,
+    "sha256": "14cc0d550fa66ce208cf264663a8057e6d66a06cd71e94612733f46adcd4a058"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/proton_coefficients.csv",
+    "path": "original_runs/fields/proton_coefficients.csv",
+    "bytes": 2253,
+    "sha256": "4d2341feee1368d94d3e30ffceb99b3b04b8b79c3142ec2e2c1f3ba964c8da2e"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/Mrp_6Z16_enclosure.npy",
+    "path": "original_runs/fields/Mrp_6Z16_enclosure.npy",
+    "bytes": 752888,
+    "sha256": "2ac80e54d7edae3b97daace13941eecf1a350a7f3089a3ea113c7b5955e2738d"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/fine.py",
+    "path": "original_runs/fields/fine.py",
+    "bytes": 1949,
+    "sha256": "5dee52428eeae8a5906f0323ac7c11d24e0d7dcf2c2fe2eede9805f435263367"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/README.txt",
+    "path": "original_runs/fields/README.txt",
+    "bytes": 2078,
+    "sha256": "e20953035ef07635b93db13d6b5033859d775d7062a39d6bae1a49ff16a87470"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/enclosure.csv",
+    "path": "original_runs/fields/enclosure.csv",
+    "bytes": 1294,
+    "sha256": "9ec195e252f7c676ebcc674412d1ed123111d999b11cd90c07bd0bed570bb396"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/MpsAB_minimax.csv",
+    "path": "original_runs/fields/MpsAB_minimax.csv",
+    "bytes": 19850,
+    "sha256": "83b4259d99dddf276ae5515ef82c19c1b5b61d7c51197f5667246588150e16aa"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB2_A.npz",
+    "path": "original_runs/fields/DAB2_A.npz",
+    "bytes": 3147462,
+    "sha256": "5becfd572e870a20eb263cd7ab8200a40f80646d28f2f744fa541692e334bae9"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/pathna.py",
+    "path": "original_runs/fields/pathna.py",
+    "bytes": 4516,
+    "sha256": "4b2678bae3917cae26ba81f7ba562533abf1d7c043cc921b1e9b6827c3219fa8"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/slices.csv",
+    "path": "original_runs/fields/slices.csv",
+    "bytes": 19158,
+    "sha256": "3db6be89fed3682e6434b40f0a0b5c3bb7f126649039a56901b47a6078a69c27"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB2_A_enclosure.npy",
+    "path": "original_runs/fields/DAB2_A_enclosure.npy",
+    "bytes": 193853,
+    "sha256": "26acf8f0ee16ff60021dce23b5ebecf6733a31677233d29b6120bf22878f7c9d"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB1_A_enclosure.npy",
+    "path": "original_runs/fields/DAB1_A_enclosure.npy",
+    "bytes": 224603,
+    "sha256": "a6c250dc3d68c7f15a7fd4bc1a7317927a3c759389e98439462dde66ea3771f9"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/mapping.csv",
+    "path": "original_runs/fields/mapping.csv",
+    "bytes": 1015,
+    "sha256": "364ece2d60785b26c84d72b9857a95dbd81d2c3456724894c49dc2f0e0be65b4"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/MpsAB_paths.csv",
+    "path": "original_runs/fields/MpsAB_paths.csv",
+    "bytes": 4343,
+    "sha256": "0f0cf092fd10b694994ad6c2d448c66490159f1077f9324d0bbe469867ee96dd"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/Mrp_7QRU_enclosure.npy",
+    "path": "original_runs/fields/Mrp_7QRU_enclosure.npy",
+    "bytes": 747312,
+    "sha256": "69d007eef4323c8efb41b17bb5249f4516ca5debf86026622693851ccd33e95d"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/geometry_extended.csv",
+    "path": "original_runs/fields/geometry_extended.csv",
+    "bytes": 4243,
+    "sha256": "c197a1cab1b534ff76f0d97b37da79b8990694b3a967150fc865216a30b0e38f"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB2_CO2.npz",
+    "path": "original_runs/fields/DAB2_CO2.npz",
+    "bytes": 3192094,
+    "sha256": "80a1892b2b51a9731c992b69e8722f5d25ce977a58e9fbce3bca36d40113ef60"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/sodium_field_slices.png",
+    "path": "original_runs/fields/sodium_field_slices.png",
+    "bytes": 119231,
+    "sha256": "178dd8b92892d232d8a7dd32be7c191058c1819b178f815db04789ff3b892bf0"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB2_CO2_enclosure.npy",
+    "path": "original_runs/fields/DAB2_CO2_enclosure.npy",
+    "bytes": 191270,
+    "sha256": "f9261496d8530c8b9cdab40ce2b834448f00092f30ef04caa32857ac4fc322ce"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/MpsAB_enclosure.npy",
+    "path": "original_runs/fields/MpsAB_enclosure.npy",
+    "bytes": 164743,
+    "sha256": "d615d55ffb3e99e47f84ba01011994cc1b6a621140c2795ea488bddb52183acd"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/Mrp_7QRU.npz",
+    "path": "original_runs/fields/Mrp_7QRU.npz",
+    "bytes": 9582043,
+    "sha256": "28d245357dec772c728c27e01415d08955705dcadfee4f99c7ad7aa4cd3db0fe"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/na.py",
+    "path": "original_runs/fields/na.py",
+    "bytes": 6164,
+    "sha256": "7e1277f306f6164d490c9d467c77c4c75987a9972d07a0b684b90c9a22332b2a"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/MpsAB_paths_enclosed.csv",
+    "path": "original_runs/fields/MpsAB_paths_enclosed.csv",
+    "bytes": 6062,
+    "sha256": "6b3c3bd67defea106d95268a110389b4c673c1f32f9140d60ee2740dea9f961f"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/geometry.csv",
+    "path": "original_runs/fields/geometry.csv",
+    "bytes": 7819,
+    "sha256": "2a0175ce586bfa140e85b2a130079231eb7bdc77a7ae1599a42baac71357f8e0"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/setupna.py",
+    "path": "original_runs/fields/setupna.py",
+    "bytes": 3832,
+    "sha256": "338d95afe22b6319fd1597fae34122d6fe3316d424747bc786b5a5717a7ecb7d"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/MpsAB_route_projection.png",
+    "path": "original_runs/fields/MpsAB_route_projection.png",
+    "bytes": 151311,
+    "sha256": "9b0196f56124dfc8f24959ad1c8ecd79b071c35dc92d3d2472edde5adf4c9eb6"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/protonation_states.csv",
+    "path": "original_runs/fields/protonation_states.csv",
+    "bytes": 35811,
+    "sha256": "9803262c4cac1c661d323366504a45a6ebdd0bac9af45da697c34fdeb5ab7d95"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/MpsAB.npz",
+    "path": "original_runs/fields/MpsAB.npz",
+    "bytes": 2905301,
+    "sha256": "3d46ab8ecc45953a5d2d2ebdca1ec002f9279ec9a273bcd3efdaae8a6b8669a4"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/DAB1_B.npz",
+    "path": "original_runs/fields/DAB1_B.npz",
+    "bytes": 3126790,
+    "sha256": "fa698d10e50f4bcf4a5202c11278b76f2c2d093dac12fd0d9bae5b169be86b58"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/strictna.py",
+    "path": "original_runs/fields/strictna.py",
+    "bytes": 2843,
+    "sha256": "d087b26f30270fc92fd490b6b307edbb70dd83b829417b3cbc1734c86df1243d"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/fine_grid_geometry.csv",
+    "path": "original_runs/fields/fine_grid_geometry.csv",
+    "bytes": 8991,
+    "sha256": "125d1bbb234bcb52d3366c2914150dc9ef3ff98589dfec13f1adfe1e04a07ba1"
+  },
+  {
+    "archive": "DAB_sodium_translocation_fields.zip",
+    "member": "DAB_Na_fields/MpsAB_minimax_enclosed.csv",
+    "path": "original_runs/fields/MpsAB_minimax_enclosed.csv",
+    "bytes": 34130,
+    "sha256": "e6af33191ec9d55deeadca90a9e3e3182b7689c891ba353f44c159c409e9b8a1"
+  }
+]
